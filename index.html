@@ -3,221 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Car Showcase - 50 Amazing Vehicles</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>500 Dogs Gallery</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo"><i class="fas fa-car"></i> CarWorld</div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#cars">Cars</a></li>
-            <li><a href="#categories">Categories</a></li>
-            <li><a href="#about">About</a></li>
-        </ul>
-        <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
+    <header>
+        <h1>🐕 500 Dogs Gallery 🐕</h1>
+        <p>Browse our amazing collection of 500 adorable dogs!</p>
+    </header>
+    
+    <main>
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Loading 500 adorable dogs...</p>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Discover <span class="highlight">100 Amazing Cars</span></h1>
-            <p class="hero-subtitle">Explore the world's most incredible vehicles and learn what makes them special</p>
-            <div class="hero-buttons">
-                <a href="#cars" class="btn btn-primary">Explore Cars</a>
-                <a href="#categories" class="btn btn-secondary">Browse Categories</a>
-            </div>
-            <div class="car-counter">
-                <div class="counter-item">
-                    <span class="counter-number" data-target="100">0</span>
-                    <p>Total Cars</p>
-                </div>
-                <div class="counter-item">
-                    <span class="counter-number" data-target="6">0</span>
-                    <p>Categories</p>
-                </div>
-                <div class="counter-item">
-                    <span class="counter-number" data-target="15">0</span>
-                    <p>Brands</p>
-                </div>
-            </div>
-        </div>
-        <div class="floating-icons">
-            <i class="fas fa-flag-checkered float-icon" style="--delay: 0s"></i>
-            <i class="fas fa-car-side float-icon" style="--delay: 1s"></i>
-            <i class="fas fa-truck-monster float-icon" style="--delay: 2s"></i>
-            <i class="fas fa-tachometer-alt float-icon" style="--delay: 3s"></i>
-            <i class="fas fa-bolt float-icon" style="--delay: 4s"></i>
-        </div>
-    </section>
-
-    <!-- Search & Filter -->
-    <section class="search-section">
-        <div class="container">
-            <div class="search-container">
-                <input type="text" id="searchInput" placeholder="Search cars..." class="search-input">
-                <i class="fas fa-search search-icon"></i>
-            </div>
-            <div class="filter-buttons">
-                <button class="filter-btn active" data-category="all">All</button>
-                <button class="filter-btn" data-category="sports">Sports</button>
-                <button class="filter-btn" data-category="luxury">Luxury</button>
-                <button class="filter-btn" data-category="suv">SUV</button>
-                <button class="filter-btn" data-category="electric">Electric</button>
-                <button class="filter-btn" data-category="classic">Classic</button>
-                <button class="filter-btn" data-category="supercars">Supercars</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Cars Grid -->
-    <section id="cars" class="cars-section">
-        <div class="container">
-            <h2 class="section-title">Car Showcase</h2>
-            <div class="cars-grid" id="carsGrid">
-                <!-- Cars will be populated by JavaScript -->
-            </div>
-            <div id="noResults" class="no-results" style="display: none;">
-                <i class="fas fa-search no-results-icon"></i>
-                <h3>No cars found</h3>
-                <p>Try a different search term or category</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Categories Section -->
-    <section id="categories" class="categories-section">
-        <div class="container">
-            <h2 class="section-title">Car Categories</h2>
-            <div class="categories-grid">
-                <div class="category-card" data-category="sports">
-                    <i class="fas fa-flag-checkered category-icon"></i>
-                    <h3>Sports Cars</h3>
-                    <p>High-performance vehicles built for speed and handling</p>
-                    <span class="category-count">18 cars</span>
-                </div>
-                <div class="category-card" data-category="luxury">
-                    <i class="fas fa-gem category-icon"></i>
-                    <h3>Luxury Cars</h3>
-                    <p>Premium vehicles with ultimate comfort and style</p>
-                    <span class="category-count">17 cars</span>
-                </div>
-                <div class="category-card" data-category="suv">
-                    <i class="fas fa-truck-monster category-icon"></i>
-                    <h3>SUVs</h3>
-                    <p>Versatile vehicles for adventure and family trips</p>
-                    <span class="category-count">17 cars</span>
-                </div>
-                <div class="category-card" data-category="electric">
-                    <i class="fas fa-bolt category-icon"></i>
-                    <h3>Electric Cars</h3>
-                    <p>Eco-friendly vehicles powering the future</p>
-                    <span class="category-count">16 cars</span>
-                </div>
-                <div class="category-card" data-category="classic">
-                    <i class="fas fa-car category-icon"></i>
-                    <h3>Classic Cars</h3>
-                    <p>Timeless beauties from automotive history</p>
-                    <span class="category-count">16 cars</span>
-                </div>
-                <div class="category-card" data-category="supercars">
-                    <i class="fas fa-tachometer-alt category-icon"></i>
-                    <h3>Supercars</h3>
-                    <p>The pinnacle of automotive engineering</p>
-                    <span class="category-count">16 cars</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Fun Facts Section -->
-    <section class="fun-facts">
-        <div class="container">
-            <h2 class="section-title">Did You Know?</h2>
-            <div class="facts-slider">
-                <div class="fact-item">
-                    <i class="fas fa-flag-checkered fact-icon"></i>
-                    <p>The fastest car in the world can reach over 300 mph</p>
-                </div>
-                <div class="fact-item">
-                    <i class="fas fa-bolt fact-icon"></i>
-                    <p>Electric cars produce zero emissions while driving</p>
-                </div>
-                <div class="fact-item">
-                    <i class="fas fa-car fact-icon"></i>
-                    <p>The first car was invented in 1886 by Karl Benz</p>
-                </div>
-                <div class="fact-item">
-                    <i class="fas fa-trophy fact-icon"></i>
-                    <p>Formula 1 cars can drive upside down on the ceiling</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <h2 class="section-title">About CarWorld</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Learn About Amazing Cars</h3>
-                    <p>CarWorld is an educational showcase designed to help you discover incredible vehicles from around the world. Each car profile includes interesting facts about performance, design, and what makes them special.</p>
-                    <p>Use the search bar to find specific cars or browse by category to explore different types of vehicles. Click on any car card to learn more fascinating details!</p>
-                    <div class="features-list">
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <p>100 Unique Cars</p>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <p>Detailed Descriptions</p>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <p>Easy Search & Filter</p>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <p>Educational Content</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <i class="fas fa-globe-americas stat-icon"></i>
-                        <h4>Global Brands</h4>
-                        <p>Cars from 10+ top manufacturers</p>
-                    </div>
-                    <div class="stat-card">
-                        <i class="fas fa-book stat-icon"></i>
-                        <h4>Educational</h4>
-                        <p>Perfect for car enthusiasts and learners</p>
-                    </div>
-                    <div class="stat-card">
-                        <i class="fas fa-mouse-pointer stat-icon"></i>
-                        <h4>Interactive</h4>
-                        <p>Search, filter, and explore easily</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 CarWorld. All Rights Reserved.</p>
-            <p class="footer-tagline">Made with <i class="fas fa-heart"></i> for car lovers everywhere</p>
-        </div>
+        
+        <div id="dogs-container" class="dogs-grid"></div>
+        
+        <button id="load-more" class="load-more-btn" style="display: none;">Load More Dogs</button>
+    </main>
+    
+    <footer>
+        <p>Made with ❤️ for dog lovers everywhere</p>
     </footer>
-
+    
     <script src="script.js"></script>
 </body>
 </html>
